@@ -12,10 +12,10 @@ logging.basicConfig(
     level=logging.INFO
 )
 
-API_TOKEN = "7942357053:AAGYaJ1rasf_kuIYJVEwnpK_kcRmLi0Ri00"
+API_TOKEN = "YOUR API TOKEN"
 
 # Path to the locally cached model
-model_path = r"C:\Users\tripa\.cache\huggingface\hub\models--TinyLlama--TinyLlama-1.1B-Chat-v1.0\snapshots\fe8a4ea1ffedaf415f4da2f062534de366a451e6"
+model_path = r"C:\Users\user\.cache\huggingface\hub\models--TinyLlama--TinyLlama-1.1B-Chat-v1.0\snapshots\fe8a4ea1ffedaf415f4da2f062534de366a451e6"
 
 logging.info("Initializing the model pipeline")
 pipe = pipeline(
